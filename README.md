@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="VeloxAI · FootWatch project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Edge rover linking pavement observations to a map review card" width="220">
 </p>
 
 <h1 align="center">VeloxAI · FootWatch</h1>
